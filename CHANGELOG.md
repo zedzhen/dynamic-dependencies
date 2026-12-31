@@ -1,4 +1,8 @@
-## v1.0.4 (unreleased)
+## v1.0.5 (unreleased)
+
+* There are no changes yet
+
+## v1.0.4 (31.12.2026)
 
 * optimize dependencies
 * update dependencies
